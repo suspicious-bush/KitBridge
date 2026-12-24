@@ -11,9 +11,9 @@ Record your real screen and own voice. Rehearse with a timer; keep the final vid
 “KitBridge checks which items fit each student and what their complete kit would cost. It prioritises getting more students within budget, then maximises savings. With exactly the same students and stock, this example reaches 14 out of 20 students, compared with 11 under first come. That's three more affordable kits in this simulation.”
 
 **1:10 — Show a student's plan; reserve equipment**
-“Each student gets a borrowing and purchase plan. When I reserve these items, the dates are saved locally. Overlapping reservations are rejected, and the next allocation excludes booked equipment. I can change budgets or borrowing fees and run the calculation again.”
+“Each student gets a borrowing and purchase plan. When I reserve these items, the dates are saved locally. Overlapping reservations are rejected, and the next allocation excludes booked equipment. I can cancel a demo booking, change budgets or borrowing fees, and run the calculation again.”
 
-**1:40 — Show report/export and test results**
+**1:40 — Show comparison export, student-plan export and test results**
 “The backend uses Python, SciPy's integer optimiser and SQLite. The interface uses JavaScript and HTML. Tests check sizes, stock limits and conflicting bookings. Twelve tiny examples matched an independent exhaustive search. In ten larger simulated scenarios, affordable kits rose from 86 to 161 out of 250 cases. Those are simulated results, not evidence of real school impact.”
 
 **2:15 — Limits and AI**

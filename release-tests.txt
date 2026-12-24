@@ -11,3 +11,7 @@ PASS: live solve, unique allocation, affordability, concurrent conflict, persist
 PASS: 12 tiny cases match independent exhaustive search on both objectives
 
 PASS: handler rendering, CSV generation, invalidation and request error recovery (simulated DOM only)
+
+PASS real HTTP: page, headers, exact-date cancellation, conflict protection, rebooking and invalid item rejection
+
+PASS: optimiser at least as good as all 300 shuffled first-come comparisons across ten synthetic scenarios

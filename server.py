@@ -31,6 +31,12 @@ def dispatch(path,d=None):
    with SOLVER_SLOT: result=solve(available)
    result['comparison']=json.loads(subprocess.check_output(['node','-e', 'const a=require("./app.js");const d=JSON.parse(require("fs").readFileSync(0,"utf8"));console.log(JSON.stringify(Object.fromEntries(["first","cost","fair"].map(k=>{const {rows,...v}=a.allocate(d,k);return [k,v]}))))'],input=json.dumps(available).encode(),cwd=ROOT))
    return 200,result
+  if path=='/release':
+   ident=d['item']; assert type(ident) is int and ident in KNOWN
+   with connect() as c:
+    cur=c.execute('DELETE FROM reservations WHERE item=? AND start=? AND end=?',(ident,a,b))
+    count=cur.rowcount
+   return (200,{'released':count}) if count else (404,{'error':'Booking no longer exists'})
   if path=='/reserve':
    ids=d['items']; assert ids and all(type(i) is int and i in KNOWN for i in ids) and len(set(ids))==len(ids)
    with connect() as c:

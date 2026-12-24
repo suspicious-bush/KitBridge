@@ -1,0 +1,83 @@
+PASS: optimiser at least as good as all 300 shuffled first-come comparisons across ten synthetic scenarios
+[
+  {
+    "seed": 0,
+    "students": 25,
+    "first_min": 3,
+    "first_mean": 5.67,
+    "first_max": 8,
+    "optimal": 13
+  },
+  {
+    "seed": 1,
+    "students": 25,
+    "first_min": 7,
+    "first_mean": 8.6,
+    "first_max": 11,
+    "optimal": 17
+  },
+  {
+    "seed": 2,
+    "students": 25,
+    "first_min": 6,
+    "first_mean": 8.13,
+    "first_max": 10,
+    "optimal": 14
+  },
+  {
+    "seed": 3,
+    "students": 25,
+    "first_min": 8,
+    "first_mean": 10.33,
+    "first_max": 12,
+    "optimal": 18
+  },
+  {
+    "seed": 4,
+    "students": 25,
+    "first_min": 8,
+    "first_mean": 11.23,
+    "first_max": 14,
+    "optimal": 19
+  },
+  {
+    "seed": 5,
+    "students": 25,
+    "first_min": 3,
+    "first_mean": 5.13,
+    "first_max": 7,
+    "optimal": 12
+  },
+  {
+    "seed": 6,
+    "students": 25,
+    "first_min": 7,
+    "first_mean": 8.97,
+    "first_max": 11,
+    "optimal": 15
+  },
+  {
+    "seed": 7,
+    "students": 25,
+    "first_min": 7,
+    "first_mean": 9.4,
+    "first_max": 11,
+    "optimal": 20
+  },
+  {
+    "seed": 8,
+    "students": 25,
+    "first_min": 5,
+    "first_mean": 7.6,
+    "first_max": 11,
+    "optimal": 15
+  },
+  {
+    "seed": 9,
+    "students": 25,
+    "first_min": 7,
+    "first_mean": 9.57,
+    "first_max": 11,
+    "optimal": 18
+  }
+]
