@@ -1,0 +1,13 @@
+no stock PASS 0
+no stock full budget PASS 5
+zero budget paid stock PASS 0
+abundant free stock PASS 5
+wrong size PASS
+catalog tampering PASS
+
+PASS: live solve, unique allocation, affordability, concurrent conflict, persisted read, unknown item rejection, non-overlap, invalid dates, exclusion
+{'affordable': 14, 'savings': 2250, 'borrowed': 35, 'optimal': True, 'comparison': {'first': {'affordable': 11, 'savings': 2244, 'borrowed': 35}, 'cost': {'affordable': 10, 'savings': 2250, 'borrowed': 35}, 'fair': {'affordable': 11, 'savings': 2250, 'borrowed': 35}}}
+
+PASS: 12 tiny cases match independent exhaustive search on both objectives
+
+PASS: handler rendering, CSV generation, invalidation and request error recovery (simulated DOM only)

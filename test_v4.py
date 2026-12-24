@@ -1,0 +1,6 @@
+import server,tempfile,concurrent.futures
+from pathlib import Path
+with tempfile.TemporaryDirectory() as t:
+ server.DB=Path(t)/'test.sqlite'; d=server.DATA.copy();d.update(start='2027-02-01',end='2027-02-07');s,v=server.dispatch('/optimise',d);assert s==200;ids=[i['id'] for row in v['rows'] for i in row['borrowed']];assert ids and len(ids)==len(set(ids));assert v['affordable']==sum(r['cost']<=r['budget'] for r in v['rows']);p=dict(start=d['start'],end=d['end'],items=ids[:1]);
+ with concurrent.futures.ThreadPoolExecutor(2) as e: statuses=list(e.map(lambda _:server.dispatch('/reserve',p)[0],range(2)))
+ assert sorted(statuses)==[200,409];assert len(server.dispatch('/reservations')[1])==1;assert server.dispatch('/reserve',dict(p,items=[99999]))[0]==400;assert server.dispatch('/reserve',dict(p,start='2027-02-08',end='2027-02-09'))[0]==200;assert server.dispatch('/optimise',dict(d,start='2027-03-01'))[0]==400;s,w=server.dispatch('/optimise',d);assert s==200 and all(i['id']!=ids[0] for r in w['rows'] for i in r['borrowed']);print('PASS: live solve, unique allocation, affordability, concurrent conflict, persisted read, unknown item rejection, non-overlap, invalid dates, exclusion');print({k:x for k,x in v.items() if k!='rows'})

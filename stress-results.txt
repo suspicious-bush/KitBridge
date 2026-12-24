@@ -1,0 +1,63 @@
+[
+  {
+    "seed": 0,
+    "optimal": true,
+    "first": 8,
+    "exact": 13
+  },
+  {
+    "seed": 1,
+    "optimal": true,
+    "first": 7,
+    "exact": 17
+  },
+  {
+    "seed": 2,
+    "optimal": true,
+    "first": 5,
+    "exact": 14
+  },
+  {
+    "seed": 3,
+    "optimal": true,
+    "first": 12,
+    "exact": 18
+  },
+  {
+    "seed": 4,
+    "optimal": true,
+    "first": 11,
+    "exact": 19
+  },
+  {
+    "seed": 5,
+    "optimal": true,
+    "first": 7,
+    "exact": 12
+  },
+  {
+    "seed": 6,
+    "optimal": true,
+    "first": 10,
+    "exact": 15
+  },
+  {
+    "seed": 7,
+    "optimal": true,
+    "first": 11,
+    "exact": 20
+  },
+  {
+    "seed": 8,
+    "optimal": true,
+    "first": 7,
+    "exact": 15
+  },
+  {
+    "seed": 9,
+    "optimal": true,
+    "first": 8,
+    "exact": 18
+  }
+]
+Totals 86 161 10

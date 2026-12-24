@@ -1,0 +1,2 @@
+PASS: live solve, unique allocation, affordability, concurrent conflict, persisted read, unknown item rejection, non-overlap, invalid dates, exclusion
+{'affordable': 14, 'savings': 2250, 'borrowed': 35, 'optimal': True, 'comparison': {'first': {'affordable': 11, 'savings': 2244, 'borrowed': 35}, 'cost': {'affordable': 10, 'savings': 2250, 'borrowed': 35}, 'fair': {'affordable': 11, 'savings': 2250, 'borrowed': 35}}}

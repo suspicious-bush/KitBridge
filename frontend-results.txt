@@ -1,0 +1,1 @@
+PASS: handler rendering, CSV generation, invalidation and request error recovery (simulated DOM only)

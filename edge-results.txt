@@ -1,0 +1,6 @@
+no stock PASS 0
+no stock full budget PASS 5
+zero budget paid stock PASS 0
+abundant free stock PASS 5
+wrong size PASS
+catalog tampering PASS

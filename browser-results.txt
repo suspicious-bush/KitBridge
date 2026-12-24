@@ -1,0 +1,1 @@
+V8 browser verification incomplete. Cloud browser navigation to http://127.0.0.1:5000 failed with ERR_CONNECTION_REFUSED. Reading the failed tab was blocked by browser policy. No workaround was attempted. Use NEXT_STEPS.md for the remaining manual checks. Frontend unit tests use a simulated DOM and do not replace browser tests.

@@ -1,0 +1,1 @@
+PASS: 12 tiny cases match independent exhaustive search on both objectives
